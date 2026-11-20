@@ -1,0 +1,55 @@
+{
+  "strategies": {
+    "Orijinal kural (8/14 dB)": {
+      "goodput": 1.3196,
+      "per": 0.5694,
+      "ber": 0.04612,
+      "oracle_ratio": 0.7597,
+      "mcs_switches": 215
+    },
+    "Eşik (AWGN tablosu)": {
+      "goodput": 1.2677,
+      "per": 0.5613,
+      "ber": 0.04376,
+      "oracle_ratio": 0.7299,
+      "mcs_switches": 435
+    },
+    "Çevrimdışı Rastgele Orman goodput regresörü": {
+      "goodput": 1.5221,
+      "per": 0.4454,
+      "ber": 0.03607,
+      "oracle_ratio": 0.8763,
+      "mcs_switches": 413
+    },
+    "OLLA (Hedef PER %15)": {
+      "goodput": 1.3845,
+      "per": 0.2842,
+      "ber": 0.02547,
+      "oracle_ratio": 0.7971,
+      "mcs_switches": 216
+    },
+    "OLLA (Hedef PER %5)": {
+      "goodput": 1.1959,
+      "per": 0.2408,
+      "ber": 0.0244,
+      "oracle_ratio": 0.6885,
+      "mcs_switches": 202
+    },
+    "LinUCB Çevrimiçi RL (α=0.2, γ=0.99)": {
+      "goodput": 1.3198,
+      "per": 0.4321,
+      "ber": 0.05278,
+      "oracle_ratio": 0.7598,
+      "mcs_switches": 355
+    },
+    "Kahin (Oracle)": {
+      "goodput": 1.7369,
+      "per": 0.314,
+      "ber": 0.03465,
+      "oracle_ratio": 1.0,
+      "mcs_switches": 493
+    }
+  },
+  "figure": "C:\\Users\\enyas\\Desktop\\Intelligent-Spectrum-Efficiency-Optimization-main\\02_OLLA_and_RL_Bandit_AMC\\results\\olla_rl_bandit_results.png",
+  "elapsed_s": 5.13
+}
