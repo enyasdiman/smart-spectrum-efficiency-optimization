@@ -64,3 +64,9 @@ Güncel tüm deneyleri adım adım çalıştırmak için [Intelligent_Spectrum_E
 - **Hareketli Kullanıcı Senaryosu**: Bit başına enerji tüketiminde **-%11.3** tasarruf (**3.89 $\rightarrow$ 3.45 µJ/bit**).
 
 Detaylı sonuçlar için [PROJE_RAPORU.md](file:///C:/Users/enyas/Desktop/Intelligent-Spectrum-Efficiency-Optimization-main/PROJE_RAPORU.md) dosyasına bakabilirsiniz.
+
+---
+
+## Lisans
+
+Bu proje [MIT Lisansı](LICENSE) altında açık kaynaklıdır (`Copyright (c) 2026 Eda Nur Yasdıman`).
